@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.3.2 — first public release (DATE)
+## 2.3.2 — first public release (1 December 2026)
 Studio Pulse puts every coding chat on your Mac in one small floating panel, with a little character for each chat.
 
 **Chats**
